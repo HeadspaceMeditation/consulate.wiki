@@ -1,1 +1,1 @@
-Welcome to the consulate wiki!
+This wiki belongs to bb00x !!
